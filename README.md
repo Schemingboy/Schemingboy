@@ -1,65 +1,17 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Schemingboy — The Dogfood Bench" src="./assets/hero-light.svg" width="100%" />
-  </picture>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img alt="Schemingboy — The Dogfood Bench" src="./assets/hero-light.svg" width="100%" /></picture></p>
 
-<p align="center">
-  <a href="https://github.com/Schemingboy/galax-recorder">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-galax-recorder-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-galax-recorder-light.svg" />
-      <img alt="01 galax-recorder — 5h audio to 9s lossless M4A" src="./assets/card-galax-recorder-light.svg" width="49.3%" />
-    </picture>
-  </a>&nbsp;<a href="https://github.com/Schemingboy/anypath-windows">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-anypath-windows-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-anypath-windows-light.svg" />
-      <img alt="02 anypath-windows — Zero browser extensions, 100% local" src="./assets/card-anypath-windows-light.svg" width="49.3%" />
-    </picture>
-  </a>
-</p>
+<p align="center"><a href="https://github.com/Schemingboy/galax-recorder"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-galax-recorder-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-galax-recorder-light.svg" /><img alt="01 galax-recorder — 5h audio to 9s lossless M4A" src="./assets/card-galax-recorder-light.svg" width="49.3%" /></picture></a>&nbsp;<a href="https://github.com/Schemingboy/anypath-windows"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-anypath-windows-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-anypath-windows-light.svg" /><img alt="02 anypath-windows — Zero browser extensions, 100% local" src="./assets/card-anypath-windows-light.svg" width="49.3%" /></picture></a></p>
 
-<p align="center">
-  <a href="https://github.com/Schemingboy/obsidian-english-reading-assistant">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-obsidian-reading-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-obsidian-reading-light.svg" />
-      <img alt="03 obsidian-english-reading-assistant — 2.95 MB Float16 WASM, 5ms paint" src="./assets/card-obsidian-reading-light.svg" width="49.3%" />
-    </picture>
-  </a>&nbsp;<a href="https://github.com/Schemingboy/polaroid-theme-toggle">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-polaroid-toggle-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-polaroid-toggle-light.svg" />
-      <img alt="04 polaroid-theme-toggle — Contrast at least 3.28:1, 0ms blur" src="./assets/card-polaroid-toggle-light.svg" width="49.3%" />
-    </picture>
-  </a>
-</p>
+<p align="center"><a href="https://github.com/Schemingboy/obsidian-english-reading-assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-obsidian-reading-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-obsidian-reading-light.svg" /><img alt="03 obsidian-english-reading-assistant — 2.95 MB Float16 WASM, 5ms paint" src="./assets/card-obsidian-reading-light.svg" width="49.3%" /></picture></a>&nbsp;<a href="https://github.com/Schemingboy/polaroid-theme-toggle"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-polaroid-toggle-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-polaroid-toggle-light.svg" /><img alt="04 polaroid-theme-toggle — Contrast at least 3.28:1, 0ms blur" src="./assets/card-polaroid-toggle-light.svg" width="49.3%" /></picture></a></p>
 
-<p align="center">
-  <a href="https://github.com/Schemingboy/everyday-tokens">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-everyday-tokens-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-everyday-tokens-light.svg" />
-      <img alt="05 everyday-tokens — 1 bar per day, 100% offline" src="./assets/card-everyday-tokens-light.svg" width="49.3%" />
-    </picture>
-  </a>&nbsp;<a href="https://github.com/Schemingboy/hero-wordcloud-review">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-hero-wordcloud-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-hero-wordcloud-light.svg" />
-      <img alt="06 hero-wordcloud-review — 6.26 MB down to 12 KB first load" src="./assets/card-hero-wordcloud-light.svg" width="49.3%" />
-    </picture>
-  </a>
-</p>
+<p align="center"><a href="https://github.com/Schemingboy/everyday-tokens"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-everyday-tokens-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-everyday-tokens-light.svg" /><img alt="05 everyday-tokens — 1 bar per day, 100% offline" src="./assets/card-everyday-tokens-light.svg" width="49.3%" /></picture></a>&nbsp;<a href="https://github.com/Schemingboy/hero-wordcloud-review"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-hero-wordcloud-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-hero-wordcloud-light.svg" /><img alt="06 hero-wordcloud-review — 6.26 MB down to 12 KB first load" src="./assets/card-hero-wordcloud-light.svg" width="49.3%" /></picture></a></p>
 
 <p align="center">
   <samp>
     <strong>Try live</strong> ·
-    <a href="https://schemingboy.github.io/polaroid-theme-toggle/">Polaroid Toggle Lab</a> ·
-    <a href="https://hero-wordcloud-review.pages.dev/">BP WordCloud Blind Review</a>
-    &nbsp;&nbsp;|&nbsp;&nbsp;
+    <a href="https://schemingboy.github.io/polaroid-theme-toggle/">Polaroid Lab</a> ·
+    <a href="https://hero-wordcloud-review.pages.dev/">BP WordCloud</a>
+    &nbsp;|&nbsp;
     <strong>Download</strong> ·
     <a href="https://github.com/Schemingboy/galax-recorder/releases/latest">拾音 v2.6.3</a> ·
     <a href="https://github.com/Schemingboy/anypath-windows/releases/latest">AnyPath v1.3.0</a> ·

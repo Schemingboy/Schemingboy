@@ -1,0 +1,7 @@
+# Local private files
+.local/
+CLAUDE.local.md
+AGENTS.local.md
+*.local.md
+.DS_Store
+Thumbs.db

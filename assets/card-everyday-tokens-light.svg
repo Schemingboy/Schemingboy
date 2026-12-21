@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 158" width="422" height="158" role="img" aria-label="everyday-tokens — 1 bar / day · 100% offline">
+  <rect x="1" y="1" width="420" height="156" rx="12" fill="#fffcf0" stroke="#dad8ce" stroke-width="1.2"/>
+
+  <!-- Left accent hairline -->
+  <rect x="1" y="18" width="3.5" height="36" rx="1.75" fill="#205ea6"/>
+
+  <!-- Top meta: number + category pill -->
+  <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#205ea6">05</text>
+  <text x="40" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="0.8" fill="#6f6e69">· DATA VIZ · REACT</text>
+
+  <!-- Custom geometric icon -->
+  
+        <g transform="translate(374, 18)">
+          <rect x="1" y="14" width="4" height="12" rx="1.2" fill="#205ea6" opacity="0.45"/>
+          <rect x="7" y="8" width="4" height="18" rx="1.2" fill="#205ea6" opacity="0.75"/>
+          <rect x="13" y="12" width="4" height="14" rx="1.2" fill="#205ea6" opacity="0.5"/>
+          <rect x="19" y="3" width="4" height="23" rx="1.2" fill="#205ea6"/>
+          <rect x="25" y="10" width="4" height="16" rx="1.2" fill="#205ea6" opacity="0.65"/>
+        </g>
+
+  <!-- Project title -->
+  <text x="20" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.2" fill="#1c1b1a">everyday-tokens</text>
+
+  <!-- Two-line hook -->
+  <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#575653">Daily AI token spend from CC Switch — one bar per</text>
+  <text x="20" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#575653">day, scroll to overlay intensity.</text>
+
+  <!-- Bottom proof footer strip -->
+  <path d="M 1 122 H 421 V 145 A 12 12 0 0 1 409 157 H 13 A 12 12 0 0 1 1 145 Z" fill="#f2f0e5"/>
+  <line x1="1" y1="122" x2="421" y2="122" stroke="#e6e4d9" stroke-width="1"/>
+  <text x="20" y="143" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#1c1b1a">1 bar / day · 100% offline</text>
+  <text x="402" y="143" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#205ea6">Source ↗</text>
+</svg>

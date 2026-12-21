@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 158" width="422" height="158" role="img" aria-label="anypath-windows — 0 browser extensions · 100% local">
+  <rect x="1" y="1" width="420" height="156" rx="12" fill="#fffcf0" stroke="#dad8ce" stroke-width="1.2"/>
+
+  <!-- Left accent hairline -->
+  <rect x="1" y="18" width="3.5" height="36" rx="1.75" fill="#205ea6"/>
+
+  <!-- Top meta: number + category pill -->
+  <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#205ea6">02</text>
+  <text x="40" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="0.8" fill="#6f6e69">· WIN32 · .NET 8</text>
+
+  <!-- Custom geometric icon -->
+  
+        <g transform="translate(374, 18)" fill="none" stroke="#205ea6" stroke-width="1.8" stroke-linecap="round">
+          <path d="M2 8 V2 H8 M20 2 H26 V8 M26 20 V26 H20 M8 26 H2 V20"/>
+          <circle cx="14" cy="14" r="3.5" fill="#205ea6" stroke="none"/>
+        </g>
+
+  <!-- Project title -->
+  <text x="20" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.2" fill="#1c1b1a">anypath-windows</text>
+
+  <!-- Two-line hook -->
+  <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#575653">One shortcut (Alt+2) to hand paths, #L code anchors,</text>
+  <text x="20" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#575653">or web elements to local AI.</text>
+
+  <!-- Bottom proof footer strip -->
+  <path d="M 1 122 H 421 V 145 A 12 12 0 0 1 409 157 H 13 A 12 12 0 0 1 1 145 Z" fill="#f2f0e5"/>
+  <line x1="1" y1="122" x2="421" y2="122" stroke="#e6e4d9" stroke-width="1"/>
+  <text x="20" y="143" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#1c1b1a">0 browser extensions · 100% local</text>
+  <text x="402" y="143" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#205ea6">v1.3.0 ↗</text>
+</svg>

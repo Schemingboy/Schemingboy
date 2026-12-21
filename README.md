@@ -77,7 +77,7 @@
 - [`galax-recorder` **v2.6.3**](https://github.com/Schemingboy/galax-recorder/releases/tag/v2.6.3) · `2026-12-21`
 - [`anypath-windows` **v1.3.0**](https://github.com/Schemingboy/anypath-windows/releases/tag/v1.3.0) · `2026-12-20`
 - [`lol-mastery7-crest` **v1.0.0**](https://github.com/Schemingboy/lol-mastery7-crest/releases/tag/v1.0.0) · `2026-12-12`
-- [`obsidian-english-reading-assistant` **1.2.0**](https://github.com/Schemingboy/obsidian-english-reading-assistant/releases/tag/v1.2.0) · `2026-12-08`
+- [`obsidian-english-reading-assistant` **1.2.0**](https://github.com/Schemingboy/obsidian-english-reading-assistant/releases/tag/1.2.0) · `2026-12-08`
 - [`kandian-ocr-mac` **v1.0.0**](https://github.com/Schemingboy/kandian-ocr-mac/releases/tag/v1.0.0) · `2026-08-13`
 <!-- releases:end -->
 
